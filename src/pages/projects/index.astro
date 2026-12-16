@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+const projects = (await getCollection('projects')).filter((item) => !item.data.draft);
+---
+<BaseLayout title="Projects" description="Open-source projects and learning in public by Hillary Nyakundi.">
+  <section class="container page-hero"><p class="kicker">Projects</p><h1>Built and shared in the open.</h1><p>Public repositories and ongoing learning, distinct from professional case studies.</p></section>
+  <section class="container page-section"><h2>Open-source projects</h2><div class="page-grid">{projects.map((item) => <article class="evidence-card"><small>{item.data.status}</small><h3>{item.data.title}</h3><p>{item.data.summary}</p><a href={item.data.url} target="_blank" rel="noreferrer">View repository ↗</a></article>)}</div><h2>Learning in public</h2><article class="evidence-card"><small>In progress</small><h3>Flutter Learning Journey</h3><p>An in-progress public learning repository, separate from shipped professional work.</p><a href="https://github.com/larymak/flutter-learning-journey" target="_blank" rel="noreferrer">View learning repository ↗</a></article></section>
+</BaseLayout>

@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import latest from '../../data/latest-articles.json';
+const articles = (await getCollection('articles')).filter((item) => !item.data.draft);
+const featuredUrls = new Set(articles.map((item) => item.data.url));
+const recent = Object.values(latest.sources).flat().filter((item) => !featuredUrls.has(item.url)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8);
+---
+<BaseLayout title="Writing & Publications" description="Technical writing, developer education articles, and published authorship by Hillary Nyakundi.">
+  <section class="container page-hero"><p class="kicker">Writing</p><h1>Making complex ideas usable.</h1><p>Selected technical writing and publications. Read each piece at its original source.</p></section>
+  <section class="container page-section"><h2>Featured articles</h2><div class="page-grid">{articles.map((item) => <article class="evidence-card"><small>{item.data.platform} · {item.data.topic}{item.data.date && ` · ${item.data.date}`}</small><h3>{item.data.title}</h3><p>{item.data.summary}</p><a href={item.data.url} target="_blank" rel="noreferrer">Read original article ↗</a></article>)}</div>
+    <h2>Books &amp; authorship</h2><article class="evidence-card"><small>IGI Global · 2023 · Book chapter</small><h3>Fostering FOSS Communities: A Guide for Newcomers</h3><p>Co-authored with Cesar Henrique De Souza in <em>Business Models and Strategies for Open Source Projects</em>.</p><a href="https://www.igi-global.com/book/business-models-strategies-open-source/292090" target="_blank" rel="noreferrer">View publisher listing ↗</a></article>
+    <p>More writing: <a class="inline-link" href="https://www.freecodecamp.org/news/author/larymak/">freeCodeCamp</a> · <a class="inline-link" href="https://larymak.hashnode.dev/">Hashnode</a></p>
+    <h2>Recent articles</h2><div class="page-grid">{recent.map((item) => <article class="evidence-card"><small>{item.platform} · {item.date}</small><h3>{item.title}</h3><a href={item.url} target="_blank" rel="noreferrer">Read original article ↗</a></article>)}</div>
+  </section>
+</BaseLayout>

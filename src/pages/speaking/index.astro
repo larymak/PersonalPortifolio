@@ -1,0 +1,8 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const events = ['DevFest Pwani', 'DevFest Kisii', "Africa's Talking Summit", 'Open Source for Everyone', 'Google I/O Extended Pwani', 'DevFest Nyeri'];
+---
+<BaseLayout title="Speaking & Workshops" description="Speaking on documentation, developer education, open source, localization, and community.">
+  <section class="container page-hero"><p class="kicker">Speaking</p><h1>Ideas made to be shared.</h1><p>I speak and facilitate workshops on developer education, technical documentation, open source, localization, and developer communities.</p></section>
+  <section class="container page-section"><h2>Selected appearances</h2><p>These events appear on my <a class="inline-link" href="https://sessionize.com/larymak/">Sessionize speaker profile</a>. Individual talk links will be added as they are verified.</p><div class="page-grid">{events.map((event) => <article class="evidence-card"><small>Speaking appearance</small><h3>{event}</h3></article>)}</div><p><a class="button" href="mailto:larymak4@gmail.com?subject=Speaking%20invitation">Invite me to speak →</a></p></section>
+</BaseLayout>

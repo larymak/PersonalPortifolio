@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+const items = (await getCollection('work')).filter((item) => !item.data.draft);
+---
+<BaseLayout title="Selected Work" description="Case studies in developer education, documentation, and technical community leadership.">
+  <section class="container page-hero"><p class="kicker">Work</p><h1>Evidence through practice.</h1><p>Selected work across education, documentation, and community building. Each case study links to public evidence.</p></section>
+  <section class="container page-section"><div class="page-grid">{items.map((item) => <article class="evidence-card"><small>{item.data.category} · {item.data.organization}</small><h2>{item.data.title}</h2><p>{item.data.summary}</p><p><strong>Role:</strong> {item.data.role}</p><a href={`/work/${item.id}/`}>Read case study →</a></article>)}</div></section>
+</BaseLayout>

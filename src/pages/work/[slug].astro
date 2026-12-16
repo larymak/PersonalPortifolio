@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const entries = (await getCollection('work')).filter((entry) => !entry.data.draft);
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<BaseLayout title={entry.data.title} description={entry.data.summary}>
+  <section class="container page-hero"><p class="kicker">{entry.data.category} · {entry.data.organization}</p><h1>{entry.data.title}</h1><p>{entry.data.summary}</p></section>
+  <section class="container page-section"><div class="prose"><p><strong>Role:</strong> {entry.data.role}</p><Content /><h2>Evidence</h2><ul>{entry.data.evidence.map((link) => <li><a href={link.url} target="_blank" rel="noreferrer">{link.label} ↗</a></li>)}</ul><p><a href="/work/">← All work</a> · <a href="/contact/">Get in touch →</a></p></div></section>
+</BaseLayout>

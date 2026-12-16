@@ -1,0 +1,52 @@
+---
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const links = [
+  ['Work', '/work/'], ['Writing', '/writing/'], ['Projects', '/projects/'],
+  ['Speaking', '/speaking/'], ['About', '/about/'],
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f7f8fc" />
+    <link rel="canonical" href={canonical} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/default.css" />
+    <link rel="stylesheet" href="/pages.css" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{title} | Hillary Nyakundi</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${title} | Hillary Nyakundi`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: 'Hillary Nyakundi', url: 'https://larymak.netlify.app/', sameAs: ['https://github.com/larymak', 'https://www.linkedin.com/in/hillary-nyakundi/', 'https://www.freecodecamp.org/news/author/larymak/', 'https://sessionize.com/larymak/'] })} />
+    <script is:inline>
+      try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'system'; } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><div class="container nav-wrap">
+      <a class="brand" href="/" aria-label="Hillary Nyakundi, home"><span>HN</span> Hillary Nyakundi</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Toggle navigation</span><span></span><span></span></button>
+      <nav id="site-nav" aria-label="Primary navigation">
+        {links.map(([label, href]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}</a>)}
+        <a class="button button-small button-outline" href="/resume/">Résumé</a>
+        <button class="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="false" title="Switch to dark mode" hidden>
+          <span class="theme-switch-thumb" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div></header>
+    <main id="main"><slot /></main>
+    <footer><div class="container footer-grid"><a class="brand brand-light" href="/"><span>HN</span> Hillary Nyakundi</a><p>Developer Relations · Developer Education<br />Nairobi, Kenya</p><div><a href="/contact/">Contact</a><a href="/resume/">Résumé</a><a href="https://github.com/larymak">GitHub ↗</a><a href="https://www.linkedin.com/in/hillary-nyakundi/">LinkedIn ↗</a><a href="https://www.youtube.com/@larymak1">YouTube ↗</a></div></div><div class="container footer-bottom"><span>© {new Date().getFullYear()} Hillary Nyakundi</span><a href="#main">Back to top ↑</a></div></footer>
+    <script is:inline src="/site.js"></script>
+  </body>
+</html>
