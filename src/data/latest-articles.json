@@ -1,0 +1,219 @@
+{
+  "updated": "2026-12-15T14:38:35.297Z",
+  "sources": {
+    "freeCodeCamp": [
+      {
+        "title": "How to Contribute to Open-Source Projects – A Handbook for Beginners",
+        "url": "https://www.freecodecamp.org/news/how-to-contribute-to-open-source-handbook/",
+        "date": "2023-09-06",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "How to Check if a Key Exists in a Dictionary in Python – Python Dict Has Key",
+        "url": "https://www.freecodecamp.org/news/how-to-check-if-a-key-exists-in-a-dictionary-in-python/",
+        "date": "2023-06-27",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "ImportError: cannot import name 'force text' from 'django.utils.encoding' [Python Error Solved]",
+        "url": "https://www.freecodecamp.org/news/importerror-cannot-import-name-force-text-from-django-utils-encoding-python-error-solved/",
+        "date": "2023-06-27",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "What is a PWA? Progressive Web Apps for Beginners",
+        "url": "https://www.freecodecamp.org/news/what-are-progressive-web-apps/",
+        "date": "2023-06-27",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "What is Ethical Hacking? A Cybersecurity Definition of Ethical Hackers",
+        "url": "https://www.freecodecamp.org/news/what-is-ethical-hacking/",
+        "date": "2023-05-09",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "Open Source Projects Every Developer Should Know About",
+        "url": "https://www.freecodecamp.org/news/open-source-projects-every-dev-should-know/",
+        "date": "2023-05-05",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "How to Communicate with ChatGPT – A Guide to Prompt Engineering",
+        "url": "https://www.freecodecamp.org/news/how-to-communicate-with-ai-tools-prompt-engineering/",
+        "date": "2023-04-20",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "How to Use GitHub Actions to  Automate Open-Source Projects",
+        "url": "https://www.freecodecamp.org/news/automate-open-source-projects-with-github-actions/",
+        "date": "2023-03-28",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "Why Python is Good for Beginners – and How to Start Learning It",
+        "url": "https://www.freecodecamp.org/news/why-learn-python-and-how-to-get-started/",
+        "date": "2023-03-01",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "Secure User Authentication Methods – 2FA, Biometric, and Passwordless Login Explained",
+        "url": "https://www.freecodecamp.org/news/user-authentication-methods-explained/",
+        "date": "2023-01-17",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "API Testing Best Practices – How to Test APIs for Beginners",
+        "url": "https://www.freecodecamp.org/news/rules-of-api-testing-for-beginners/",
+        "date": "2022-12-16",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "GitHub Search Tips – How to Search Issues, Repos, and More Effectively on GitHub",
+        "url": "https://www.freecodecamp.org/news/github-search-tips/",
+        "date": "2022-10-17",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "OOP Meaning – What is Object-Oriented Programming?",
+        "url": "https://www.freecodecamp.org/news/what-is-object-oriented-programming/",
+        "date": "2022-09-06",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "Top Benefits of a Student Email Address",
+        "url": "https://www.freecodecamp.org/news/top-benefits-of-student-email-address/",
+        "date": "2022-03-30",
+        "platform": "freeCodeCamp"
+      },
+      {
+        "title": "Python Project Ideas to Improve Your Résumé",
+        "url": "https://www.freecodecamp.org/news/python-project-ideas-to-improve-your-resume/",
+        "date": "2022-03-08",
+        "platform": "freeCodeCamp"
+      }
+    ],
+    "Hashnode": [
+      {
+        "title": "AWS re/Start - Cloud Computing for Beginners",
+        "url": "https://larymak.hashnode.dev/aws-restart-cloud-computing-for-beginners",
+        "date": "2024-02-06",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "User Authentication Techniques",
+        "url": "https://larymak.hashnode.dev/user-authentication-techniques",
+        "date": "2022-11-30",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "What is Blockchain Development - Blockchain Definition\nfor Beginners",
+        "url": "https://larymak.hashnode.dev/what-is-blockchain-development-blockchain-definition-for-beginners",
+        "date": "2022-04-22",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Django PostgreSQL Migration from SQLite",
+        "url": "https://larymak.hashnode.dev/django-postgresql-migration-from-sqlite",
+        "date": "2022-04-11",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Python Project Ideas to Improve Your Résumé",
+        "url": "https://larymak.hashnode.dev/python-project-ideas-to-improve-your-resume",
+        "date": "2022-04-05",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Develop Your Brand as a Developer - Personal Portfolio",
+        "url": "https://larymak.hashnode.dev/develop-your-brand-as-a-developer",
+        "date": "2022-02-08",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Getting Started with UI/UX Design - New Podcast Episode",
+        "url": "https://larymak.hashnode.dev/getting-started-with-ui-ux-design",
+        "date": "2021-11-24",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "The JavaScript Switch Statement Explained with Examples",
+        "url": "https://larymak.hashnode.dev/the-javascript-switch-statement-explained-with-examples",
+        "date": "2021-11-22",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Ongoing & Upcoming Hackathons and Coding Challenges - November edition",
+        "url": "https://larymak.hashnode.dev/ongoing-and-upcoming-hackathons-and-coding-challenges-november-edition",
+        "date": "2021-11-09",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "The Do's and Don'ts of Front-End Documentation",
+        "url": "https://larymak.hashnode.dev/the-dos-and-donts-of-front-end-documentation",
+        "date": "2021-10-13",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "A curated list of resources to help you get started with Hacktoberfest",
+        "url": "https://larymak.hashnode.dev/a-curated-list-of-resources-to-help-you-get-started-with-hacktoberfest",
+        "date": "2021-10-05",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Introduction to HTML - What is HTML?",
+        "url": "https://larymak.hashnode.dev/introduction-to-html-what-is-html",
+        "date": "2021-09-13",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Developer Communities to Join to Help You Grow Your Tech Career.",
+        "url": "https://larymak.hashnode.dev/developer-communities-to-join-to-help-you-grow-your-tech-career",
+        "date": "2021-08-03",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Create a Password Generator Using Python",
+        "url": "https://larymak.hashnode.dev/create-a-password-generator-using-python",
+        "date": "2021-06-28",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "What is Front-end? How to Become a Front End Developer",
+        "url": "https://larymak.hashnode.dev/what-is-front-end-how-to-become-a-front-end-developer",
+        "date": "2021-06-16",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Integrating Chatbot into your next project",
+        "url": "https://larymak.hashnode.dev/integrating-chatbot-into-your-next-project",
+        "date": "2021-05-12",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "How To Write A Killer Resume & Stand Out in a Crowd",
+        "url": "https://larymak.hashnode.dev/how-to-write-a-killer-resume-and-stand-out-in-a-crowd",
+        "date": "2021-05-06",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "10 Programming Jokes I Bet You will relate to Even if you are not a Programmer.",
+        "url": "https://larymak.hashnode.dev/10-programming-jokes-i-bet-you-will-relate-to-even-if-you-are-not-a-programmer",
+        "date": "2021-04-22",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Working with GitHub Branches",
+        "url": "https://larymak.hashnode.dev/working-with-github-branches",
+        "date": "2021-04-12",
+        "platform": "Hashnode"
+      },
+      {
+        "title": "Must have Themes and Extensions for every Developers - Visual studio code setup",
+        "url": "https://larymak.hashnode.dev/must-have-themes-and-extensions-for-every-developers-visual-studio-code-setup",
+        "date": "2021-04-07",
+        "platform": "Hashnode"
+      }
+    ]
+  }
+}
